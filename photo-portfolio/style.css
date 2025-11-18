@@ -1,0 +1,80 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+.navbar {
+    position: absolute;
+    top:0;
+    left:0;
+    right:0;
+}
+
+
+.navbar .container {
+    padding: 1rem  6%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items:center;
+    background-color: #000;
+}
+
+.navbar .logo {
+    height: 30px;
+    overflow: hidden;
+}
+
+.navbar .logo a {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.navbar .logo a strong {
+    font-family: 'Jost', sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: -3px;
+
+}
+
+.navbar ul {
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar  ul a{
+    font-size: 19px;
+    font-weight: 400;
+    color: #aaa;
+    text-transform: capitalize;
+}
+
+.navbar ul a:hover {
+    color: #fff;
+}
+
+.header {
+    background-image: url(./images/villa1.jpg);
+    height: 100vh;
+    width: 100%;
+    background-position: top right;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+.header .container {
+    padding: 1rem 6%;
+    display: flex;
+}
